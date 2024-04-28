@@ -1,5 +1,17 @@
 Welcome to the GWAS_pipeline wiki!
 
+### How to filter original BGEN files
+
+```bash
+bash generate_include_snps_list.sh
+# Wait until jobs are finished before running next line
+
+python split_bgen_by_region_qctool.py
+# Wait until jobs are finished before running next line
+
+python filter_bgens_for_qc_criteria.py
+```
+
 ### How to extract relevant fields from UK Biobank bulk files
 
 
